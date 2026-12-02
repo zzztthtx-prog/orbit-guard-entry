@@ -1,0 +1,26 @@
+/* Orbit Guard page shell: a dark room, the game centred, nothing else. */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #02030a;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+#game {
+  display: block;
+  width: min(100vw, 133.33vh);
+  height: auto;
+  aspect-ratio: 4 / 3;
+  background: #060a1c;
+  box-shadow: 0 0 64px rgba(64, 110, 255, 0.28), 0 0 0 1px rgba(110, 180, 255, 0.22);
+  cursor: crosshair;
+}
